@@ -320,7 +320,7 @@ body.splash-on{overflow:hidden}
 <main id="top">
 <div class="stats" id="stats">
   <div class="wrap">
-    <div><b data-count="1200" data-suffix="+">1,200+</b>Musicians</div>
+     <div><b data-count="50" data-suffix="+">40+</b>Streams</div>
     <div><b data-count="40" data-suffix="+">40+</b>Genres</div>
     <div><b data-count="150" data-suffix="+">150+</b>Cities</div>
     <div><b data-count="300" data-suffix="+">300+</b>Collaborations</div>
@@ -426,7 +426,7 @@ body.splash-on{overflow:hidden}
 <section id="faq">
   <div class="wrap">
     <h2 data-reveal="up">Questions</h2>
-    <details data-reveal="up" style="--d:0"><summary>Is Taalverse free?</summary><p>Joining and creating a profile is free.</p></details>
+
     <details data-reveal="up" style="--d:1"><summary>Do I need to be a professional?</summary><p>No. Students, hobbyists and professionals are all welcome.</p></details>
     <details data-reveal="up" style="--d:2"><summary>Which languages are supported?</summary><p>We start with English, Tamil and Hindi, and will add more.</p></details>
     <details data-reveal="up" style="--d:3"><summary>Can I list my music classes?</summary><p>Yes. Gurus can add class details and reach new students.</p></details>
@@ -519,15 +519,24 @@ const musicians=[
     city:"Thanjavur",
     tradition:"Carnatic",
     photo:"WhatsApp Image 2026-11-29 at 10.42.04 PM.jpeg",
-    stats:[{value:"40+ Years",label:"Performance Legacy"}]
-    /* No about, titles, milestones or events here, so those tabs do not appear. */
+    stats:[{value:"40+ Years",label:"Performance Legacy"}],
+    about:"<b>T.R. Ravichandran</b> is a Nadaswaram artist from Thanjavur, well known in Malaysia and through Raj TV. He is associated with Nadha Isai Sangamam and has performed in many programmes in several countries, as well as playing music in the film industry. He also teaches Thavil and Nadaswaram classes at Mela Vidhi, and has trained his daughter and son and guided them into the music industry. Over the years he has made many contributions to music.",
+titles:[
+  "Well known in Malaysia",
+  "Well known through Raj TV",
+  "Nadha Isai Sangamam"
+],
+milestones:[
+  "Performed in many programmes in several countries",
+  "Played music in the film industry",
+  "Teaches Thavil and Nadaswaram classes at Mela Vidhi",
+  "Trained his daughter and son and guided them into the music industry",
+  "Made many contributions to music"
+],
+         /* e.g. "1987: Performed at Republic Day, Delhi" */
+    events:["Temple Festivals", "Weddings", "Auspicious Ceremonies"]
   },
-  {
-    name:"T.R.Sivachandran D.Music,B.A.Music",
-    instrument:"Thavil",
-    city:"Thanjavur",
-    tradition:"Carnatic",
-  }
+  
 ];
 
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
